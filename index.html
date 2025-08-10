@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>discord.gg/uaee</title>
+  <style>
+    html, body {
+      margin: 0; padding: 0; height: 100%; overflow: hidden;
+      font-family: 'Courier New', Courier, monospace;
+      color: black;
+      display: flex; justify-content: center; align-items: center;
+      flex-direction: column; text-align: center;
+      background-color: #808080;
+    }
+    video {
+      width: 480px;
+      height: auto;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      background: black;
+    }
+    .text {
+      font-size: 3em;
+      letter-spacing: 5px;
+      margin-top: 2vh;
+      color: black;
+      text-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+    .subtext {
+      font-size: 1.5em;
+      letter-spacing: 3px;
+      margin-top: 0.5vh;
+      color: black;
+      text-shadow: 0 0 6px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+
+  <video autoplay muted loop playsinline>
+    <source src="https://cdn.discordapp.com/attachments/1394356764484440209/1404195123134201866/SSYouTube.online___360p.mp4?ex=689a4e1e&is=6898fc9e&hm=1039caafbd89b5b6d5a2794ac07f44ef692e6da36ef640d7a335ca4c88562312&" type="video/mp4" />
+    Your browser does not support the video tag.
+  </video>
+
+  <div class="text">Xyn</div>
+  <div class="subtext">discord/Uaee</div>
+
+  <!-- First Audio Track (plays immediately) -->
+  <audio id="audio1" autoplay loop>
+    <source src="https://cdn.discordapp.com/attachments/1394356764484440209/1404215575768596581/v14044g50000d1p7lr7og65j3t5jo5qg_online-video-cutter.com.mp4?ex=689a612a&is=68990faa&hm=3516a0b14dafeb8c378229819a6489233812145a5301641414a26d45cd7d45f1&" type="audio/mp4" />
+    Your browser does not support the audio element.
+  </audio>
+
+  <!-- Second Audio Track (starts after 2 seconds) -->
+  <audio id="audio2" loop>
+    <source src="https://cdn.discordapp.com/attachments/1397036164573302995/1404215749245145211/ZIeORlL02kA.mp3?ex=689a6153&is=68990fd3&hm=d9c69c9b43962665f5ce82c304c93701e10ba3df74220bca8ed58418f273a242&" type="audio/mp3" />
+    Your browser does not support the audio element.
+  </audio>
+
+  <script>
+    // After 2 seconds, play second audio
+    setTimeout(() => {
+      const audio2 = document.getElementById('audio2');
+      audio2.play().catch(() => {
+        console.log('Audio2 play prevented by browser autoplay policy.');
+      });
+    }, 2000);
+  </script>
+
+</body>
+</html>
